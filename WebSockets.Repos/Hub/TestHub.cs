@@ -15,6 +15,7 @@ public class TestHub : Hub
 
     public override async Task OnDisconnectedAsync(Exception? exception)
     {
+        ConnectedClients.Remove(Context.ConnectionId);
         await base.OnDisconnectedAsync(exception);
     }
 
