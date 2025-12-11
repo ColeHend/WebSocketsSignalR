@@ -1,0 +1,6 @@
+WebSockets.Repos/bin/
+WebSockets.Repos/obj/
+WebSockets.Web/bin/
+WebSockets.Web/obj/
+WebSockets.Web/wwwroot
+WebSockets.Web/ClientApp/node_modules/
